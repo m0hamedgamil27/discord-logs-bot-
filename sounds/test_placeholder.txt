@@ -1,0 +1,10 @@
+# Test Sound
+This is a placeholder for test.mp3
+You should replace this with actual MP3/WAV/OGG audio files.
+
+To add sounds:
+1. Download or record audio files
+2. Place them in this sounds folder
+3. Restart the bot
+4. Use !sounds to see available sounds
+5. Use !play filename to play them
